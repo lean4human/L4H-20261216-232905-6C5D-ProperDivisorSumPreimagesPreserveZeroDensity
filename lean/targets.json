@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232905-6C5D-ProperDivisorSumPreimagesPreserveZeroDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c577b510170c4ee968775207bfe5f46179c40225228b2ec89c2cbaedb1b620b6",
+      "source": {
+        "revision": "ca6896907f1042568cef9c592fd3bc5801715b6a",
+        "path": "README.md",
+        "sha256": "e99c7aec46731f783e6460697990074ad3d5247204ec3ab4543c6d6b23a01581",
+        "authors": [
+          "Paul Erdős",
+          "Andrew Granville",
+          "Carl Pomerance",
+          "Claudia Spiro"
+        ],
+        "locator": "Section 1, printed page 169, Conjecture 4. Section 5, printed page 200, first paragraph, gives the equivalent zero-density preimage formulation.",
+        "prior_credit": "Erdős, Granville, Pomerance, and Spiro posed Conjecture 4 and gave the example with products of two distinct primes for the converse direction. Erdős proved that the positive integers outside the range of the proper divisor sum have positive lower density. Erdős Problems 955 credits Paul Pollack for the primes, Lee Troupe for unusually many distinct prime factors and for sums of two squares, and Paul Pollack, Carl Pomerance, and Lola Thompson for the result under a bound on the counting function of the target set. These preimage results cover particular sets or growth conditions."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every set $A$ of zero natural density, does its preimage\n$$\ns^{-1}(A)=\\{n\\in\\mathbb{Z}_{>0}:s(n)\\in A\\}\n$$\nalso have zero natural density?\n\nConjecture 4 on page 169 of the original paper says that the forward image of every set of positive upper density has positive upper density. On page 200 the authors use the equivalent preimage formulation above.\n\nThe same paper gives a counterexample to the converse of the positive-upper-density formulation. The products of distinct primes $p$ and $q$ form a set of zero natural density, but the values $s(pq)=p+q+1$ form a set of natural density $1/2$. Erdős also proved that the positive integers outside the range of $s$ have positive lower density. This set has empty preimage.\n\nErdős Problems 955 lists narrower preimage results for the primes, integers with unusually many distinct prime factors, sums of two squares, and sets with at most $x^{1/2+o(1)}$ elements up to $x$. The conjecture asks about every zero-density set.",
+          "title": "Erdős–Granville–Pomerance–Spiro conjecture on zero-density preimages under the proper divisor sum",
+          "value": "The target gives a single precise statement for whether every set of zero natural density has a zero-density preimage under the proper divisor sum. It also gives an exact criterion for a counterexample."
+        },
+        "zh": {
+          "statement": "对每个自然密度为零的集合 $A$，它在真因子和函数下的原像\n$$\ns^{-1}(A)=\\{n\\in\\mathbb{Z}_{>0}:s(n)\\in A\\}\n$$\n是否也有零自然密度？\n\n原论文第 169 页的猜想 4 断言，每个上密度为正的集合在真因子和函数下的像仍有正上密度。作者在第 200 页使用了上面这个等价的原像表述。\n\n同一篇论文给出了正上密度表述的逆命题的反例。不同素数 $p$ 和 $q$ 的乘积组成的集合有零自然密度，而值 $s(pq)=p+q+1$ 组成的集合的自然密度为 $1/2$。埃尔德什还证明，不属于 $s$ 的值域的正整数构成一个下密度为正的集合，其原像为空。\n\n埃尔德什问题第 955 题列举了若干适用范围较窄的原像结论，涉及素数集合、不同素因子个数异常多的整数、两个平方数之和，以及不超过 $x$ 的元素至多有 $x^{1/2+o(1)}$ 个的集合。原猜想涉及每一个零自然密度集合。",
+          "title": "埃尔德什、格兰维尔、波默兰斯与斯皮罗关于真因子和函数的零自然密度原像猜想",
+          "value": "形式化将所有零自然密度集合的原像断言写成一个精确命题，并给出反例必须满足的条件。"
+        }
+      }
+    }
+  }
 }
